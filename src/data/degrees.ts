@@ -1,0 +1,227 @@
+import { DegreeRescueProfile } from "@/types/skill";
+
+export const DEGREES: DegreeRescueProfile[] = [
+  {
+    slug: "bcom",
+    title: "B.Com (Bachelor of Commerce)",
+    shortName: "B.Com",
+    stream: "Commerce & Management",
+    typicalReality:
+      "Plain B.Com + Tally caps around ₹1.8–2.6 LPA while AI/ERP automates manual voucher work. Layering SQL, Power BI, Financial Modeling, or Performance Marketing onto commerce sense jumps entry pay to ₹4.2–8.5 LPA.",
+    aiVulnerabilityScore: 68,
+    whatAiAutomates: [
+      "Manual invoice data entry & routine Tally ledger posting",
+      "Basic GST reconciliation spreadsheets & standard MIS templates",
+    ],
+    whatStaysHuman: [
+      "SQL + Power BI revenue/margin diagnostics",
+      "3-Statement financial modeling & credit risk judgment",
+      "D2C performance marketing ROAS & quick-commerce P&L",
+    ],
+    rescueTracks: [
+      { skillSlug: "business-data-analytics", transitionMonths: "4–6 Mos", codingRequired: "Low (SQL + BI)", fresherLpa: "₹4.2–7.5 LPA", whyItWorks: "Commerce margin sense + SQL/Power BI is India's fastest non-coding tech pivot." },
+      { skillSlug: "fintech-financial-analysis", transitionMonths: "4–7 Mos", codingRequired: "Excel + SQL/BI", fresherLpa: "₹4.5–8.5 LPA", whyItWorks: "Direct path into Mumbai/BKC FinTech, NBFCs & corporate FP&A." },
+      { skillSlug: "digital-marketing", transitionMonths: "3–5 Mos", codingRequired: "No-Code", fresherLpa: "₹3.6–6.5 LPA", whyItWorks: "Fastest paid growth route across Indian D2C & performance agencies." },
+      { skillSlug: "data-science-ai", transitionMonths: "6–9 Mos", codingRequired: "Python + SQL", fresherLpa: "₹5.5–9.5 LPA", whyItWorks: "High-ceiling FinTech & applied AI analytics path." },
+    ],
+    mistakesToAvoid: [
+      "Taking a ₹10L Tier-3 MBA just to postpone learning practical job tools",
+      "Listing 'MS Word & Tally Basics' expecting ₹5+ LPA callbacks",
+    ],
+    faqs: [{ q: "Can B.Com grads enter high-paying IT or Analytics roles without coding?", a: "Yes—Business & Data Analytics (Excel + SQL + Power BI), Performance Marketing, and FinTech Modeling hire B.Com grads year-round at ₹4.2–8.5 LPA." }],
+  },
+  {
+    slug: "ba",
+    title: "BA (Bachelor of Arts / Humanities)",
+    shortName: "BA",
+    stream: "Arts & Humanities",
+    typicalReality:
+      "BA grads bring empathy, writing clarity, and cultural instinct. Channeling those traits into UI/UX Design, Performance Growth, Content Strategy, HR Talent Ops, or Privacy Compliance beats low-paying clerical jobs.",
+    aiVulnerabilityScore: 62,
+    whatAiAutomates: ["Generic SEO blog drafting, routine transcription & scripted support"],
+    whatStaysHuman: ["Live user research & UX product flows", "Retention video storytelling & ad hooks", "Talent negotiation & DPDP privacy compliance"],
+    rescueTracks: [
+      { skillSlug: "ui-ux-design", transitionMonths: "5–7 Mos", codingRequired: "No-Code (Figma)", fresherLpa: "₹4.2–8.0 LPA", whyItWorks: "Human psychology + Figma systems pay software-grade salaries." },
+      { skillSlug: "digital-marketing", transitionMonths: "3–5 Mos", codingRequired: "No-Code", fresherLpa: "₹3.6–6.5 LPA", whyItWorks: "Turns writing & persuasion into measurable ad funnel ROI." },
+      { skillSlug: "hr-talent-analytics", transitionMonths: "3–5 Mos", codingRequired: "No-Code + BI", fresherLpa: "₹3.6–6.2 LPA", whyItWorks: "Pairs people intuition with Boolean X-Ray sourcing & BI." },
+      { skillSlug: "content-video-strategy", transitionMonths: "2–5 Mos", codingRequired: "No-Code", fresherLpa: "₹3.2–6.0 LPA", whyItWorks: "Rapid creative portfolio entry." },
+    ],
+    mistakesToAvoid: ["Spending 4+ years in exam isolation with zero backup digital skills"],
+    faqs: [{ q: "Do product startups hire BA graduates?", a: "Yes—for UI/UX Design, Content & Growth Marketing, HR Analytics, and Privacy Ops where portfolios matter far more than stream." }],
+  },
+  {
+    slug: "bba",
+    title: "BBA / BMS (Management)",
+    shortName: "BBA / BMS",
+    stream: "Commerce & Management",
+    typicalReality:
+      "Theory frameworks alone don't unlock good fresher jobs. Adding SQL/Power BI, Quick-Commerce Ops, Meta/Google Ads, or AI Workflow Automation transforms BBA polish into immediate employability.",
+    aiVulnerabilityScore: 60,
+    whatAiAutomates: ["Generic slide summaries & routine CRM status spreadsheets"],
+    whatStaysHuman: ["Quick-commerce SKU P&L & stockouts", "Paid growth experimentation & CRO", "n8n/AI operational automation"],
+    rescueTracks: [
+      { skillSlug: "business-data-analytics", transitionMonths: "4–6 Mos", codingRequired: "SQL + BI", fresherLpa: "₹4.2–7.5 LPA", whyItWorks: "Backs management flair with hard analytical numbers." },
+      { skillSlug: "ecommerce-operations", transitionMonths: "3–5 Mos", codingRequired: "No-Code", fresherLpa: "₹3.8–6.5 LPA", whyItWorks: "Blinkit/Zepto/Amazon category ops hire BBA grads fast." },
+      { skillSlug: "digital-marketing", transitionMonths: "3–5 Mos", codingRequired: "No-Code", fresherLpa: "₹3.6–6.5 LPA", whyItWorks: "High agency & D2C brand demand." },
+      { skillSlug: "ai-prompt-automation", transitionMonths: "3–6 Mos", codingRequired: "Low-Code", fresherLpa: "₹4.5–8.5 LPA", whyItWorks: "Automates real SMB workflows." },
+    ],
+    mistakesToAvoid: ["Jumping blindly into ₹12L Tier-3 MBA debt right after BBA"],
+    faqs: [{ q: "Should BBA grads get a job first or do MBA right away?", a: "Work 1–2 years using Analytics, E-Com Ops, or Growth Marketing first unless you clear CAT/XAT into a top-20 B-school." }],
+  },
+  {
+    slug: "bsc",
+    title: "B.Sc (General Science: Physics / Maths / Bio / Chem)",
+    shortName: "B.Sc General",
+    stream: "IT & Engineering",
+    typicalReality:
+      "Pure B.Sc grads often end up in underpaid lab/sales roles despite sharp quantitative or scientific training. Pivoting into Data Science & AI, Business Analytics, HealthTech Informatics, or QA Automation unlocks ₹4.5–9 LPA tech growth.",
+    aiVulnerabilityScore: 58,
+    whatAiAutomates: ["Routine lab data entry & static clinical/research summaries"],
+    whatStaysHuman: ["Applied Python/SQL statistical modeling", "ABDM HealthTech clinical analytics", "Playwright/API QA & Cyber Security"],
+    rescueTracks: [
+      { skillSlug: "data-science-ai", transitionMonths: "6–9 Mos", codingRequired: "Python + SQL", fresherLpa: "₹5.5–9.5 LPA", whyItWorks: "Science quantitative rigor translates cleanly into ML & analytics." },
+      { skillSlug: "healthcare-informatics", transitionMonths: "5–7 Mos", codingRequired: "SQL + BI", fresherLpa: "₹4.2–7.5 LPA", whyItWorks: "Ideal high-growth tech pivot for Life Science / Bio / Chem grads." },
+      { skillSlug: "business-data-analytics", transitionMonths: "4–6 Mos", codingRequired: "SQL + BI", fresherLpa: "₹4.2–7.5 LPA", whyItWorks: "Fast analytical bridge across industries." },
+      { skillSlug: "software-testing-qa", transitionMonths: "4–6 Mos", codingRequired: "Light Scripting", fresherLpa: "₹3.8–6.8 LPA", whyItWorks: "Reliable software team entry." },
+    ],
+    mistakesToAvoid: ["Assuming only B.Sc IT or B.Tech students can enter analytics or QA roles"],
+    faqs: [{ q: "Can a B.Sc Biotech or Physics grad switch to tech?", a: "Yes—Healthcare Informatics, Data Analytics, Data Science, and QA Automation value scientific thinking over CS degrees." }],
+  },
+  {
+    slug: "bca",
+    title: "BCA (Computer Applications)",
+    shortName: "BCA",
+    stream: "IT & Engineering",
+    typicalReality:
+      "BCA covers CS fundamentals, yet graduates lose out without deployed apps, Git discipline, and cloud/security proof. 5–7 months building live Full-Stack, Cyber Security, Data/AI, or QA portfolios beats paying ₹5L for a slow MCA.",
+    aiVulnerabilityScore: 54,
+    whatAiAutomates: ["Basic HTML/CSS static sites & boilerplate CRUD code"],
+    whatStaysHuman: ["Production API/DB design & cloud deploys", "SOC/VAPT security defense", "Applied ML & RAG systems"],
+    rescueTracks: [
+      { skillSlug: "python-full-stack", transitionMonths: "5–8 Mos", codingRequired: "Full Coding", fresherLpa: "₹4.5–8.5 LPA", whyItWorks: "Live Next.js + Django/FastAPI repos win startup offers without MCA." },
+      { skillSlug: "cyber-security", transitionMonths: "5–8 Mos", codingRequired: "Light Scripting", fresherLpa: "₹4.8–8.5 LPA", whyItWorks: "Huge Mumbai/Bangalore SOC & VAPT hiring." },
+      { skillSlug: "data-science-ai", transitionMonths: "6–9 Mos", codingRequired: "Python + SQL", fresherLpa: "₹5.5–9.5 LPA", whyItWorks: "Combines coding familiarity with AI upside." },
+      { skillSlug: "software-testing-qa", transitionMonths: "4–6 Mos", codingRequired: "Moderate Scripting", fresherLpa: "₹3.8–6.8 LPA", whyItWorks: "Fast software engineering entry." },
+    ],
+    mistakesToAvoid: ["Buying an expensive MCA solely for a degree stamp while having an empty GitHub"],
+    faqs: [{ q: "Is MCA mandatory for BCA grads in 2026–27?", a: "No—deployed SaaS projects, clean SQL, Docker/AWS fluency, or SIEM security labs unlock ₹5–8.5 LPA directly." }],
+  },
+  {
+    slug: "bsc-it",
+    title: "B.Sc IT / B.Sc Computer Science",
+    shortName: "B.Sc IT / CS",
+    stream: "IT & Engineering",
+    typicalReality:
+      "Massive Mumbai/Pune talent pool where college syllabi lag modern tools by 7+ years. Upgrading directly to Cyber Security, Cloud DevOps, Python/Java Full-Stack, or Data/AI breaks the ₹2.4 LPA desktop-support ceiling.",
+    aiVulnerabilityScore: 52,
+    whatAiAutomates: ["L1 password resets & static college demo web pages"],
+    whatStaysHuman: ["SOC triage & Burp VAPT testing", "Terraform AWS + Kubernetes reliability", "Full-Stack APIs & ML pipelines"],
+    rescueTracks: [
+      { skillSlug: "cyber-security", transitionMonths: "5–8 Mos", codingRequired: "Light Scripting", fresherLpa: "₹4.8–8.5 LPA", whyItWorks: "Turns OS/networking credits into high-demand BFSI security roles." },
+      { skillSlug: "cloud-devops", transitionMonths: "6–9 Mos", codingRequired: "YAML + Scripting", fresherLpa: "₹5.0–9.0 LPA", whyItWorks: "High shortage of Docker + Terraform + AWS freshers." },
+      { skillSlug: "python-full-stack", transitionMonths: "5–8 Mos", codingRequired: "Full Coding", fresherLpa: "₹4.5–8.5 LPA", whyItWorks: "Strong Mumbai/Pune product hiring." },
+      { skillSlug: "data-science-ai", transitionMonths: "6–9 Mos", codingRequired: "Python + SQL", fresherLpa: "₹5.5–9.5 LPA", whyItWorks: "High 5-year salary ceiling." },
+    ],
+    mistakesToAvoid: ["Settling for ₹2.2 LPA desktop/data-entry jobs out of campus frustration"],
+    faqs: [{ q: "How do B.Sc IT grads stand out against B.Tech peers?", a: "With live production proof—Wazuh SOC labs, Terraform AWS stacks, or deployed Next.js/FastAPI apps on GitHub." }],
+  },
+  {
+    slug: "btech",
+    title: "B.Tech / B.E. (CSE, IT, EXTC, Mech, Civil)",
+    shortName: "B.Tech / B.E.",
+    stream: "IT & Engineering",
+    typicalReality:
+      "Generic B.Tech graduates—especially from core branches or Tier-3 colleges—face shrinking mass-recruiter intakes. Deep specialization in Data/AI, Java/Python Full-Stack, Cloud DevOps, or EV Embedded unlocks ₹5–10+ LPA.",
+    aiVulnerabilityScore: 46,
+    whatAiAutomates: ["Rote textbook CRUD & basic L1 production monitoring tickets"],
+    whatStaysHuman: ["High-scale Java/Python architecture & RAG AI", "EV/Embedded firmware & CAN bus", "Kubernetes SRE & Cyber defense"],
+    rescueTracks: [
+      { skillSlug: "data-science-ai", transitionMonths: "5–8 Mos", codingRequired: "Python + SQL", fresherLpa: "₹5.5–9.5 LPA", whyItWorks: "Strong analytical fit for modern AI engineering." },
+      { skillSlug: "java-full-stack", transitionMonths: "5–8 Mos", codingRequired: "Full Coding", fresherLpa: "₹4.5–8.0 LPA", whyItWorks: "Direct GCC & enterprise banking alignment." },
+      { skillSlug: "cloud-devops", transitionMonths: "5–8 Mos", codingRequired: "IaC + Scripting", fresherLpa: "₹5.0–9.0 LPA", whyItWorks: "Rare fresher skill stack with steep pay." },
+      { skillSlug: "embedded-systems-iot", transitionMonths: "5–8 Mos", codingRequired: "Embedded C/C++", fresherLpa: "₹4.5–8.5 LPA", whyItWorks: "Top rescue for EXTC/Mech/EEE grads into EV & chip firms." },
+    ],
+    mistakesToAvoid: ["Waiting 12 months passively for one delayed service-company offer letter"],
+    faqs: [{ q: "Can Mechanical or EXTC B.E. grads enter high-paying IT or EV roles?", a: "Yes—either specialize in Embedded Systems / Supply Chain Analytics or build a 6-month Java/Python/Cloud portfolio." }],
+  },
+  {
+    slug: "mcom",
+    title: "M.Com / Postgrad Career Switcher",
+    shortName: "M.Com / Switcher",
+    stream: "Postgrad",
+    typicalReality:
+      "M.Com grads stuck in ₹3 LPA manual back-office or Tally ops can leverage mature domain clarity with SQL, Power BI, Financial Modeling, or AI Workflow Automation to jump to ₹6–10 LPA analyst tracks.",
+    aiVulnerabilityScore: 65,
+    whatAiAutomates: ["Manual bookkeeping & static recurring Excel reports"],
+    whatStaysHuman: ["CFO Power BI dashboards, FinTech risk & AI ops automation"],
+    rescueTracks: [
+      { skillSlug: "fintech-financial-analysis", transitionMonths: "4–6 Mos", codingRequired: "Excel + SQL/BI", fresherLpa: "₹4.5–8.5 LPA", whyItWorks: "Turns postgrad finance depth into FinTech impact." },
+      { skillSlug: "business-data-analytics", transitionMonths: "4–6 Mos", codingRequired: "SQL + Power BI", fresherLpa: "₹4.2–7.5 LPA", whyItWorks: "Broad hiring across D2C, SaaS & BFSI." },
+      { skillSlug: "ai-prompt-automation", transitionMonths: "3–5 Mos", codingRequired: "Low-Code", fresherLpa: "₹4.5–8.5 LPA", whyItWorks: "Automate repetitive finance & ops pipelines." },
+      { skillSlug: "ecommerce-operations", transitionMonths: "3–5 Mos", codingRequired: "No-Code", fresherLpa: "₹3.8–6.5 LPA", whyItWorks: "Immediate commercial margin ownership." },
+    ],
+    mistakesToAvoid: ["Enrolling in another theoretical postgrad diploma instead of learning SQL & BI"],
+    faqs: [{ q: "Is M.Com too late to shift into analytics?", a: "Not at all—mature communication plus SQL & Power BI projects gets strong shortlist velocity." }],
+  },
+  {
+    slug: "12th-commerce",
+    title: "12th Commerce (Just Passed / FY B.Com)",
+    shortName: "12th Commerce",
+    stream: "12th",
+    typicalReality:
+      "Starting right after 12th gives you a 3-year compounding lead. Pair your graduation with practical skills like Digital Marketing, Business Analytics, UI/UX, or FinTech modeling by Year 2 instead of graduating with zero portfolio.",
+    aiVulnerabilityScore: 64,
+    whatAiAutomates: ["Routine ledger typing & template accounting prep"],
+    whatStaysHuman: ["Growth marketing, SQL/BI decision support & financial modeling"],
+    rescueTracks: [
+      { skillSlug: "digital-marketing", transitionMonths: "3–5 Mos", codingRequired: "No-Code", fresherLpa: "₹3.6–6.5 LPA", whyItWorks: "Start paid internships during FY/SY B.Com." },
+      { skillSlug: "business-data-analytics", transitionMonths: "4–6 Mos", codingRequired: "SQL + BI", fresherLpa: "₹4.2–7.5 LPA", whyItWorks: "Future-proof data skills early." },
+      { skillSlug: "fintech-financial-analysis", transitionMonths: "5–7 Mos", codingRequired: "Excel + BI", fresherLpa: "₹4.5–8.5 LPA", whyItWorks: "Strong Mumbai BFSI growth." },
+      { skillSlug: "chartered-accountancy", transitionMonths: "48–60 Mos", codingRequired: "No-Code", fresherLpa: "₹8.5–14.0 LPA", whyItWorks: "Elite statutory finance credential if committed." },
+    ],
+    mistakesToAvoid: ["Waiting until final-year TY B.Com exams to learn practical tools"],
+    faqs: [{ q: "What skills should I learn in FY/SY B.Com?", a: "Excel + SQL + Power BI or Performance Digital Marketing so you graduate with real internships and offers." }],
+  },
+  {
+    slug: "12th-science",
+    title: "12th Science (PCM / PCB)",
+    shortName: "12th Science",
+    stream: "12th",
+    typicalReality:
+      "You don't need an IIT/NIT stamp or multiple drop years to earn high tech salaries. Practical tracks in Data/AI, Cyber Security, Full-Stack, or HealthTech Informatics give massive compounding early.",
+    aiVulnerabilityScore: 48,
+    whatAiAutomates: ["Rote textbook code syntax & repetitive lab docs"],
+    whatStaysHuman: ["Applied AI systems, cyber security, cloud & HealthTech analytics"],
+    rescueTracks: [
+      { skillSlug: "data-science-ai", transitionMonths: "6–9 Mos", codingRequired: "Python + SQL", fresherLpa: "₹5.5–9.5 LPA", whyItWorks: "Top growth ceiling." },
+      { skillSlug: "cyber-security", transitionMonths: "5–8 Mos", codingRequired: "Light Scripting", fresherLpa: "₹4.8–8.5 LPA", whyItWorks: "Hands-on security defense." },
+      { skillSlug: "python-full-stack", transitionMonths: "5–8 Mos", codingRequired: "Full Coding", fresherLpa: "₹4.5–8.5 LPA", whyItWorks: "Ship real software products early." },
+      { skillSlug: "healthcare-informatics", transitionMonths: "5–7 Mos", codingRequired: "Low-Code", fresherLpa: "₹4.2–7.5 LPA", whyItWorks: "Top tech pivot for PCB Biology students." },
+    ],
+    mistakesToAvoid: ["Taking multiple coaching drop years without building digital skills"],
+    faqs: [{ q: "Can 12th PCB students without Maths enter tech?", a: "Yes—Healthcare Informatics, UI/UX Design, Cyber Security, Business Analytics, and QA Testing welcome PCB grads." }],
+  },
+  {
+    slug: "12th-arts",
+    title: "12th Arts / Humanities",
+    shortName: "12th Arts",
+    stream: "12th",
+    typicalReality:
+      "Arts students bring narrative, visual, and human empathy superpowers. Pairing BA/Mass Media with UI/UX Design, Performance Marketing, Content Strategy, or Legal Tech opens high-paying digital roles without coding.",
+    aiVulnerabilityScore: 58,
+    whatAiAutomates: ["Commodity article spinning & generic translation"],
+    whatStaysHuman: ["Product UX design, viral video retention, CRO & DPDP governance"],
+    rescueTracks: [
+      { skillSlug: "ui-ux-design", transitionMonths: "5–7 Mos", codingRequired: "No-Code", fresherLpa: "₹4.2–8.0 LPA", whyItWorks: "Software-grade pay without coding." },
+      { skillSlug: "content-video-strategy", transitionMonths: "2–5 Mos", codingRequired: "No-Code", fresherLpa: "₹3.2–6.0 LPA", whyItWorks: "Immediate freelance & agency demand." },
+      { skillSlug: "digital-marketing", transitionMonths: "3–5 Mos", codingRequired: "No-Code", fresherLpa: "₹3.6–6.5 LPA", whyItWorks: "Fast hiring velocity." },
+      { skillSlug: "legal-tech", transitionMonths: "4–7 Mos", codingRequired: "No-Code", fresherLpa: "₹5.0–9.0 LPA", whyItWorks: "Strong corporate privacy & compliance route." },
+    ],
+    mistakesToAvoid: ["Assuming Arts restricts you only to teaching or competitive exams"],
+    faqs: [{ q: "What is the highest-paying no-code skill after 12th Arts?", a: "UI/UX Product Design (up to ₹16–30 LPA at 5 yrs) and Performance Digital Marketing." }],
+  },
+];
+
+export function getDegreeBySlug(slug: string): DegreeRescueProfile | undefined {
+  return DEGREES.find((d) => d.slug === slug);
+}

@@ -1,0 +1,33 @@
+# Find My Skill / Find My Skills (findmyskill)
+
+> Live URL: https://findmyskill-in.web.app
+> India's 100% Free Skill Intelligence & Career Roadmap Platform for 12th students, B.Com, BA, BBA, B.Sc, BCA, B.Sc IT, B.Tech, M.Com, MBA aspirants, and career switchers. Zero pricing tiers or paywalls — adaptive Skill DNA scan, Resume-to-Spider Graph ATS engine (PDF/DOCX/TXT), live Gemini Ask FMS advisor, 4-mode interactive Spider Graph, Skill IQ (0-300) & All-India percentile, Node Skill Trees, What-If Skill Stacker, 5 Live Sandboxes, Side-by-Side Skill Comparator, and 5-page A4 PDF dossiers.
+
+## Core Platform Flows
+- / : High-trust Find My Skill homepage featuring Resume PDF/DOCX Spider Graph uploader, Gemini Ask FMS console, 34+ Indian skill tracks, Side-by-Side Comparator, India Hiring Hubs Map, 12 free tools, and FAQ hub
+- /test : Plain-English Adaptive Multi-Stage Skill Scan (12 Quick Scan + 20 Deep Skill IQ scenarios with live mini Spider Graph)
+- /results : 4-Mode Spider Graph Dashboard (You vs Track, Month 0-3-6 Growth Slider, Top-5 Switcher, 360 Peer Check) + 9:16 PNG Skill DNA Card & 5-page A4 Blueprint PDF
+- /book-audit : Free 1:1 Career & Skill Counselling Scheduler (Online Video / In-Person Mumbai, Thane, Kalyan hubs)
+
+## 15-Tool Hub (/tools)
+- 01 /tools/ask-fms : Ask FMS Skill Co-Pilot (Gemini AI) + floating quick-drawer
+- 02 /tools/skill-tree : Interactive SVG Node-Graph Skill Trees with Not Started / Learning / Mastered tracking
+- 03 /tools/skill-stacker : Atomic Skill Stacking & India Salary Multiplier (124 atomic skills)
+- 04 /tools/sandbox : Live Skill Sandboxes (Cyber, Data/AI, Full-Stack, Digital Marketing, QA Checkout Widget)
+- 05 /tools/resume-xray : Resume & JD Skill Gap ATS X-Ray + 6-Second Brutal Recruiter Simulator + Spider Graph overlay
+- 06 /tools/ai-risk-meter : AI Replacement Risk & Skill Half-Life Meter (years) + AI-proof pivots
+- 07 /tools/compare : 3-Layer Dual Spider Graph Skill vs Skill Comparator + 12-metric matrix
+- 08 /tools/degree-rescue : Degree-to-Skill Rescue Finder (11 Indian degrees: 12th Commerce/Science, B.Com, BA, BBA, BCA, B.Sc, B.Sc IT, B.Tech, M.Com, Non-IT Switchers)
+- 09 /tools/salary-roi : India Salary, Cost & ROI Simulator (Mumbai/MMR, Pune, Bengaluru, Delhi NCR, Tier-2) + EN/HI/MR Parent Clarity Brief
+- 10 /tools/adjacent-skills : Transferable / Adjacent Skill Finder across 34+ skill tracks
+- 11 /tools/projects-interview : Portfolio Project Blueprints + 160+ Interactive Interview Drills
+- 12 /tools/planner : Study Pace Planner & Upskilling Cost Savings Estimator
+- 13 /tools/voice-interview : 3-Min Browser AI Voice Mock Interviewer with live filler detector & model answers
+- 14 /tools/profile-grader : Free GitHub & LinkedIn Profile Grader (catches forked tutorial clones & writes recruiter headlines)
+- 15 /verify : Official Verified Skill IQ Digital Badge registry with 1-click Add to LinkedIn & 1080x1080 PNG badge
+
+## Programmatic SEO Library (90+ Static Pages)
+- /skills : Filterable directory of 34 Indian skill tracks & 124 atomic skills (/skills/[slug])
+- /compare/[pair] : 20 head-to-head Indian skill track comparisons
+- /after/[degree] : 11 Indian degree career rescue guides
+- /privacy & /privacy-withdraw : DPDP Act 2023 & Rules 2025 compliant notice and 1-click consent withdrawal

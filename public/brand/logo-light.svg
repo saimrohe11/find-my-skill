@@ -1,0 +1,12 @@
+<svg width="248" height="56" viewBox="0 0 248 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(2, 2) scale(0.8125)">
+    <polygon points="8,45 25,20 29.1,30.8 15,51" fill="#1446C8" />
+    <polygon points="25,20 32.5,20 41,36 34,44" fill="#DC2626" />
+    <polygon points="34,44 46,20 39,17 56,10 53,28 49,24 41,36" fill="#F97316" />
+  </g>
+  <text x="60" y="38" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.8">
+    <tspan fill="#0F172A">find</tspan>
+    <tspan fill="#F97316">my</tspan>
+    <tspan fill="#0F172A">skills</tspan>
+  </text>
+</svg>

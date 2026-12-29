@@ -1,26 +1,193 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-cream: #faf8f4;
+  --bg-white: #ffffff;
+  --bg-muted: #f4f5f7;
+  --bg-indigo: #0b1120;
+  --bg-indigo-deep: #131b31;
+  --border-subtle: rgba(15, 23, 42, 0.08);
+  --ink-charcoal: #0f172a;
+  --ink-secondary: #475569;
+  --ink-muted: #64748b;
+  --brand-cobalt: #1446c8;
+  --brand-cobalt-hover: #1d4ed8;
+  --brand-mango: #ea580c;
+  --brand-copper: #c2410c;
+  --brand-amber: #fb923c;
+  --brand-berry: #e11d48;
+  --brand-emerald: #059669;
+  --brand-plum: #7c3aed;
+  --dark-indigo: #161430;
+  --siri-gradient: linear-gradient(135deg, #2563eb 0%, #06b6d4 30%, #fb923c 68%, #f43f5e 100%);
+  --card-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.08);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-jakarta), var(--font-devanagari), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.font-devanagari {
+  font-family: var(--font-devanagari), var(--font-jakarta), sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-cream);
+  color: var(--ink-charcoal);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  background-color: var(--bg-cream);
+  color: var(--ink-charcoal);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tap-target {
+  min-height: 48px;
+}
+
+.fruitful-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.08);
+}
+
+/* Tactile architectural dot-matrix & warm editorial paper texture (zero network cost) */
+.fms-paper-texture {
+  background-color: var(--bg-cream);
+  background-image:
+    radial-gradient(rgba(15, 23, 42, 0.042) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.45) 0%, rgba(250, 248, 244, 0.15) 100%);
+  background-size: 20px 20px, 100% 100%;
+}
+
+/* Seamless top hairline & vignette transition for dark atmospheric bands */
+.fms-dark-seam {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    inset 0 24px 48px -28px rgba(0, 0, 0, 0.65),
+    inset 0 -24px 48px -28px rgba(0, 0, 0, 0.65);
+}
+
+/* Restrained diagonal light sheen + crisp tactile press for Royal Cobalt primary CTAs */
+.btn-cobalt-sheen {
+  position: relative;
+  overflow: hidden;
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease, box-shadow 180ms ease;
+}
+
+.btn-cobalt-sheen::after {
+  content: "";
+  position: absolute;
+  inset: -40% auto -40% -90%;
+  width: 55%;
+  background: linear-gradient(110deg, transparent 0%, rgba(255, 255, 255, 0.28) 50%, transparent 100%);
+  transform: skewX(-18deg) translateX(-100%);
+  pointer-events: none;
+  transition: transform 450ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-cobalt-sheen:hover::after {
+  transform: skewX(-18deg) translateX(460%);
+}
+
+.btn-cobalt-sheen:active {
+  transform: scale(0.985);
+}
+
+@keyframes fms-loader-float {
+  0%,
+  100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-4px) scale(1.06);
+  }
+}
+
+.fms-loader-float {
+  animation: fms-loader-float 1.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.siri-gradient-bg {
+  background: var(--siri-gradient);
+}
+
+@keyframes siri-orb-spin {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.06);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+@keyframes siri-orb-counter {
+  0% {
+    transform: rotate(0deg) scale(1.04);
+  }
+  50% {
+    transform: rotate(-180deg) scale(0.96);
+  }
+  100% {
+    transform: rotate(-360deg) scale(1.04);
+  }
+}
+
+.siri-orb-spin {
+  animation: siri-orb-spin 8s linear infinite;
+}
+
+.siri-orb-counter {
+  animation: siri-orb-counter 10s linear infinite;
+}
+
+@keyframes fms-marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-33.3333%, 0, 0);
+  }
+}
+
+.fms-marquee-track {
+  animation: fms-marquee-scroll 28s linear infinite;
+}
+
+*:focus-visible {
+  outline: 2px solid #1446c8;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
 }

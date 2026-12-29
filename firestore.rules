@@ -1,0 +1,101 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isCounselorAdmin() {
+      return request.auth != null
+        && request.auth.token.email == 'kordixglobal@gmail.com'
+        && request.auth.token.email_verified == true;
+    }
+
+    function isValidIndianPhone(phone) {
+      return phone is string && phone.matches('^[6-9][0-9]{9}$');
+    }
+
+    function isValidLeadCreate(data) {
+      return data.keys().hasAll([
+        'fullName',
+        'phone',
+        'currentStatus',
+        'city',
+        'consentVersion',
+        'consentTimestamp',
+        'coreCallbackConsent',
+        'marketingConsent',
+        'createdAt'
+      ])
+      && data.fullName is string
+      && data.fullName.size() >= 2
+      && data.fullName.size() <= 100
+      && isValidIndianPhone(data.phone)
+      && data.currentStatus is string
+      && data.city is string
+      && data.consentVersion == 'v1.0-2026'
+      && data.coreCallbackConsent == true
+      && data.marketingConsent is bool;
+    }
+
+    // Public can ONLY create validated, DPDP-consented leads.
+    // Only authenticated counselor admin (kordixglobal@gmail.com) can read or update leads.
+    match /leads/{leadId} {
+      allow create: if isValidLeadCreate(request.resource.data);
+      allow read, update: if isCounselorAdmin();
+      allow delete: if false;
+    }
+
+    // 360-degree peer blind-spot checks: public create-only, counselor admin read.
+    match /peer_checks/{checkId} {
+      allow create: if request.resource.data.sessionId is string
+        && request.resource.data.sessionId.size() >= 1
+        && request.resource.data.scores is map;
+      allow read, update, delete: if isCounselorAdmin();
+    }
+
+    // DPDP Act 2023 consent withdrawal & erasure requests: public create-only.
+    match /erasure_requests/{reqId} {
+      allow create: if isValidIndianPhone(request.resource.data.phone)
+        && request.resource.data.requestedAt is string;
+      allow read, update: if isCounselorAdmin();
+      allow delete: if false;
+    }
+
+    match /consent_withdrawals/{reqId} {
+      allow create: if isValidIndianPhone(request.resource.data.phone)
+        && request.resource.data.requestedAt is string;
+      allow read, update: if isCounselorAdmin();
+      allow delete: if false;
+    }
+
+    // Authenticated learner account profiles (own UID read/write + counselor admin read)
+    match /users/{uid} {
+      allow read: if (request.auth != null && request.auth.uid == uid) || isCounselorAdmin();
+      allow write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Silent clickstream & tool engagement events: public create, counselor admin read
+    match /events/{eventId} {
+      allow create: if request.resource.data.eventType is string
+        && request.resource.data.timestamp is string;
+      allow read: if isCounselorAdmin();
+      allow update, delete: if false;
+    }
+
+    // Verifiable Skill IQ Credentials (/verify): public read & create, strictly zero PII (no phone/email)
+    match /badges/{badgeId} {
+      allow read: if true;
+      allow create: if !('phone' in request.resource.data)
+        && !('email' in request.resource.data)
+        && request.resource.data.badgeId is string
+        && request.resource.data.name is string
+        && request.resource.data.trackTitle is string
+        && request.resource.data.skillIQ is number
+        && request.resource.data.issuedAt is string;
+      allow update, delete: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
